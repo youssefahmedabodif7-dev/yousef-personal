@@ -5,8 +5,8 @@
   "dir": "rtl",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#eff6ff",
-  "theme_color": "#b4233b",
+  "background_color": "#fff0ec",
+  "theme_color": "#a52f3d",
   "icons": [
     {
       "src": "yousef-duck.jpg",
