@@ -1,0 +1,18 @@
+{
+  "name": "يوسف | YOUSEF",
+  "short_name": "يوسف",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2fb",
+  "theme_color": "#7562a8",
+  "icons": [
+    {
+      "src": "duck.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
