@@ -1,5 +1,5 @@
-const CACHE = "yousef-pwa-v3";
-const APP_FILES = ["./", "./index.html", "./manifest.json", "./duck.svg", "./duck-photo.jpg"];
+const CACHE = "yousef-pwa-v4";
+const APP_FILES = ["./", "./index.html", "./manifest.json", "./duck.svg", "./yousef-duck.jpg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_FILES)));
   self.skipWaiting();
