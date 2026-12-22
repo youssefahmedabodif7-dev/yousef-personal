@@ -5,8 +5,8 @@
   "dir": "rtl",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f5f2fb",
-  "theme_color": "#7562a8",
+  "background_color": "#eff6ff",
+  "theme_color": "#2563eb",
   "icons": [
     {
       "src": "duck.svg",
@@ -14,5 +14,7 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "scope": "./",
+  "id": "./"
 }
