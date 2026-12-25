@@ -125,7 +125,83 @@ body,.side,.card,.day,input,textarea,select,.top{transition:background-color .2s
   .nav button{width:auto;white-space:nowrap;padding:9px 12px}.nav button:hover{transform:translateY(-2px)}
   main{padding:14px}.top{padding:13px 14px;align-items:flex-start;flex-direction:column}.top h1{font-size:22px}
   .card{padding:16px}.timer{font-size:50px}
-}</style></head>
+}
+/* Teacher channels layout and theme fixes */
+#youtube .teacher-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+  gap:14px;
+  align-items:stretch;
+  width:100%;
+  min-width:0;
+}
+#youtube .teacher-card{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:space-between;
+  gap:13px;
+  min-width:0;
+  max-width:100%;
+  overflow:hidden;
+  padding:16px;
+  background:linear-gradient(160deg,#292930,#202027);
+  border:1px solid #51434a;
+  color:#f5eef0;
+  box-shadow:0 8px 20px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.05);
+}
+#youtube .teacher-card>div:first-child{min-width:0;width:100%}
+#youtube .teacher-card b{
+  display:block;
+  color:#f4dce1;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+#youtube .teacher-card small{
+  color:#c6b9be;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+  text-align:right;
+}
+#youtube .teacher-card .row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:9px;
+  width:100%;
+}
+#youtube .teacher-card .row button,
+#youtube .teacher-card>button{
+  flex:1 1 145px;
+  min-width:0;
+  white-space:normal;
+  line-height:1.4;
+}
+#youtube .teacher-card .teacher-link{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#youtube .card[style*="background:var(--panel)"]{
+  background:linear-gradient(145deg,#292930,#202027)!important;
+  border:1px solid #51434a;
+  color:#f5eef0;
+}
+:root[data-theme="dark"] #youtube .card[style*="background:var(--panel)"] h4{
+  color:#f2c6cf;
+}
+#youtube .card[style*="background:var(--panel)"] .field label{color:#eadde1}
+@media(max-width:520px){
+  #youtube .teacher-list{grid-template-columns:minmax(0,1fr)}
+  #youtube .teacher-card .row{flex-direction:column}
+  #youtube .teacher-card .row button,
+  #youtube .teacher-card>button{width:100%;flex-basis:auto}
+}
+
+</style></head>
 <body><div class="app"><aside class="side"><div class="brand"><img src="yousef-duck.jpg" alt="البطة"> <span>يـوسـف</span></div><nav class="nav" id="nav">
 <button class="active" data-page="home">الرئيسية</button><button data-page="week">الجدول الأسبوعي</button><button data-page="reminders">التذكيرات</button><button data-page="study">جدول المذاكرة</button><button data-page="pomodoro">بومودورو</button><button data-page="youtube">يوتيوب المذاكرة</button><button data-page="settings">الإعدادات</button><button data-page="about">حول البرنامج</button></nav></aside>
 <main><div class="top"><h1 id="pageTitle">الرئيسية</h1><div class="row"><button class="secondary" id="themeToggle" type="button" onclick="toggleTheme()">🌙 الوضع الداكن</button><span class="muted" id="today"></span></div></div>
