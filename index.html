@@ -2,12 +2,130 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#d62828"><meta name="description" content="يوسف - منظمك الشخصي للمذاكرة واليوم">
+<meta name="theme-color" content="#8f1e34"><meta name="description" content="يوسف - منظمك الشخصي للمذاكرة واليوم">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="yousef-duck.jpg" type="image/jpeg">
 <title>يوسف | YOUSEF</title>
-<style>
-:root{--bg:#fff0ec;--panel:#fff8f5;--ink:#4a211d;--muted:#875c54;--main:#a52f3d;--soft:#f7d5cf;--line:#e6b4aa;--good:#34866b}*{box-sizing:border-box}body{margin:0;background:var(--bg);background-image:linear-gradient(rgba(65,12,24,.46),rgba(65,12,24,.46)),url("./yousef-duck.jpg");background-size:cover;background-position:center;background-attachment:fixed;color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;background:var(--main);color:white}button.secondary{background:var(--soft);color:var(--ink)}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:#f8e2dc;padding:24px 16px;border-left:1px solid var(--line);position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:bold;margin-bottom:28px}.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%}.nav{display:grid;gap:7px}.nav button{background:transparent;color:var(--muted);text-align:right}.nav button.active,.nav button:hover{background:var(--soft);color:var(--main)}main{padding:28px;max-width:1100px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.top h1{margin:0;font-size:27px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:color-mix(in srgb,var(--panel) 92%,transparent);padding:19px;border:1px solid var(--line);border-radius:18px;margin-bottom:15px}.stat{font-size:28px;font-weight:bold;color:var(--main);margin:8px 0}.page{display:none}.page.active{display:block}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.field{display:grid;gap:6px;margin:10px 0;flex:1;min-width:150px}input,textarea,select{width:100%;border:1px solid var(--line);background:white;color:var(--ink);padding:11px;border-radius:10px}textarea{min-height:80px}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item small{display:block;color:var(--muted);margin-top:4px}.danger{background:#fbe9ed;color:#9c3850}.timer{font-size:58px;text-align:center;font-weight:bold;margin:15px}.days{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:8px;overflow:auto}.day{background:#fff8f5;border:1px solid var(--line);padding:12px;border-radius:12px;min-height:120px}.day b{color:var(--main)}.notice{background:#fff0f2;border:1px solid #f0bac4;padding:12px;border-radius:12px;color:#8f2035;font-size:14px}.yt{aspect-ratio:16/9;width:100%;border:0;border-radius:12px}.hide{display:none!important}footer{color:var(--muted);font-size:12px;margin-top:28px}.teacher-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.teacher-card{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.teacher-card small{display:block;color:var(--muted);margin-top:5px;direction:ltr;text-align:right}.teacher-link{display:inline-block;white-space:nowrap;text-decoration:none;background:var(--main);color:#fff;padding:9px 11px;border-radius:10px;font-size:13px}.playlist-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:13px;margin:9px 0}.playlist-videos{padding:8px 12px 12px;border:1px solid var(--line);border-top:0;border-radius:0 0 13px 13px;margin-top:-10px;background:var(--panel)}.playlist-player{position:relative;margin-top:12px}.playlist-player .yt{display:block}.player-nav{position:absolute;inset:auto 10px 10px 10px;display:flex;justify-content:space-between;pointer-events:none}.player-nav button{pointer-events:auto;opacity:.94;padding:8px 12px;box-shadow:0 2px 8px #0006}.playlist-toggle{white-space:nowrap}@media(max-width:760px){.app{display:block}.side{height:auto;position:relative;padding:12px;border-left:0;border-bottom:1px solid var(--line)}.brand{margin:0 8px 10px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px}.nav button:focus{outline:2px solid var(--main)}main{padding:17px}.top h1{font-size:22px}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#24100e;--panel:#48201d;--ink:#fff2ec;--muted:#e6bdb2;--main:#ed786c;--soft:#66312d;--line:#8b4941;--good:#55b98e} :root[data-theme="dark"] .side{background:rgba(48,20,17,.97)} :root[data-theme="dark"] .card{background:rgba(72,32,29,.95)} :root[data-theme="dark"] .day{background:#48201d} :root[data-theme="dark"] input,:root[data-theme="dark"] textarea,:root[data-theme="dark"] select{background:#321714;color:var(--ink);border-color:var(--line)} :root[data-theme="dark"] .notice{background:#4a1725;border-color:#8b4941;color:#fff0e9} :root[data-theme="dark"] .danger{background:#78332f;color:#fff0e9} :root[data-theme="dark"] hr{border-color:var(--line)!important} body,.side,.card,.day,input,textarea,select{transition:background-color .2s,color .2s,border-color .2s}</style></head>
+<style>:root{
+  color-scheme:light;
+  --bg:#e9e9ec;--panel:#f7f7f9;--ink:#24242b;--muted:#777781;
+  --main:#981f32;--main-dark:#681323;--soft:#f0dce0;--line:#d5cbd0;
+  --good:#23866b;--side-color:#202027;--shadow:0 12px 28px rgba(25,18,22,.12);
+  --deep-shadow:0 7px 0 #5d1321,0 12px 20px rgba(35,12,18,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;color:var(--ink);
+  background:linear-gradient(135deg,rgba(13,13,18,.88),rgba(53,18,27,.82)),url("./yousef-duck.jpg") center/cover fixed;
+  font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6
+}
+button,input,textarea,select{font:inherit}
+button{
+  cursor:pointer;border:1px solid rgba(255,255,255,.13);border-radius:13px;
+  padding:11px 17px;color:#fff;font-weight:700;letter-spacing:.1px;
+  background:linear-gradient(180deg,#bd354b 0%,#941e33 58%,#761629 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 0 #55101e,0 9px 16px rgba(50,10,20,.2);
+  transition:transform .16s ease,filter .16s ease,box-shadow .16s ease
+}
+button:hover{filter:brightness(1.1);transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 7px 0 #55101e,0 13px 20px rgba(50,10,20,.25)}
+button:active{transform:translateY(3px);box-shadow:inset 0 2px 5px rgba(0,0,0,.2),0 2px 0 #55101e}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid rgba(190,63,84,.35);outline-offset:2px}
+button.secondary{
+  color:#71182a;border:1px solid #d7aab3;
+  background:linear-gradient(180deg,#fff 0%,#f1e5e8 100%);
+  box-shadow:inset 0 1px 0 #fff,0 4px 0 #c8a3aa,0 8px 14px rgba(30,10,15,.1)
+}
+button.secondary:hover{box-shadow:inset 0 1px 0 #fff,0 6px 0 #c8a3aa,0 11px 17px rgba(30,10,15,.14)}
+button.danger{background:linear-gradient(180deg,#777780,#4e4e57);color:#fff;box-shadow:0 4px 0 #34343b,0 8px 14px #0002}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh;max-width:1600px;margin:0 auto}
+.side{
+  background:linear-gradient(160deg,#25252d 0%,#17171d 70%,#35121d 100%);
+  color:#fff;padding:25px 17px;border-left:1px solid rgba(255,255,255,.09);
+  position:sticky;top:0;height:100vh;box-shadow:8px 0 30px rgba(0,0,0,.18);z-index:5
+}
+.brand{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:800;letter-spacing:.7px;margin-bottom:32px;color:#fff}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:16px;border:2px solid #b9364c;box-shadow:0 5px 14px #0006}
+.nav{display:grid;gap:9px}
+.nav button{
+  width:100%;text-align:right;color:#d0cbd0;background:transparent;border:1px solid transparent;
+  padding:12px 14px;border-radius:13px;box-shadow:none;font-weight:600
+}
+.nav button:hover{background:#ffffff0d;color:#fff;border-color:#ffffff12;transform:translateX(-3px);box-shadow:none}
+.nav button.active{
+  color:#fff;background:linear-gradient(110deg,#a9253c,#71172a);
+  border-color:#c64b60;box-shadow:inset 0 1px 0 #ffffff35,0 5px 12px #0004
+}
+main{padding:30px;max-width:1240px;width:100%;margin:0 auto;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px;padding:16px 20px;border:1px solid #ffffff20;border-radius:18px;background:rgba(250,248,249,.94);box-shadow:var(--shadow)}
+.top h1{margin:0;font-size:27px;font-weight:800;color:#681629}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{
+  background:rgba(250,249,250,.96);padding:21px;border:1px solid rgba(255,255,255,.7);
+  border-radius:19px;margin-bottom:17px;box-shadow:var(--shadow);backdrop-filter:blur(12px)
+}
+.card h2,.card h3,.card h4{color:#681629;margin-top:0}
+.stat{font-size:31px;font-weight:800;color:var(--main);margin:8px 0}
+.page{display:none}.page.active{display:block;animation:pageIn .24s ease}
+@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.row{display:flex;gap:11px;align-items:center;flex-wrap:wrap}
+.field{display:grid;gap:7px;margin:11px 0;flex:1;min-width:150px}
+.field label{font-weight:700;color:#4a3339}
+input,textarea,select{
+  width:100%;border:1px solid #d4c5ca;background:#fff;color:#29252a;
+  padding:12px 13px;border-radius:12px;box-shadow:inset 0 2px 4px rgba(20,10,15,.045);
+  transition:border-color .16s,box-shadow .16s
+}
+input:focus,textarea:focus,select:focus{outline:0;border-color:#a52b42;box-shadow:0 0 0 3px rgba(165,43,66,.12)}
+textarea{min-height:88px;resize:vertical}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}.item small{display:block;color:var(--muted);margin-top:4px}
+.timer{font-size:64px;text-align:center;font-weight:800;margin:18px;color:#8f1e34;font-variant-numeric:tabular-nums}
+.days{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:9px;overflow:auto}
+.day{background:#fff;border:1px solid var(--line);padding:13px;border-radius:14px;min-height:120px;box-shadow:0 4px 12px #1a101408}
+.day b{color:var(--main)}
+.notice{background:#f8edf0;border:1px solid #e4c1c9;padding:13px 15px;border-radius:13px;color:#762137;font-size:14px}
+.yt{aspect-ratio:16/9;width:100%;border:0;border-radius:15px;box-shadow:0 12px 28px #0003}
+.hide{display:none!important}
+footer{color:#d4cbd0;font-size:12px;margin-top:28px;text-align:center}
+.teacher-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:11px}
+.teacher-card{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 12px #1a101408}
+.teacher-card small{display:block;color:var(--muted);margin-top:5px;direction:ltr;text-align:right}
+.teacher-link{display:inline-block;white-space:nowrap;text-decoration:none;background:var(--main);color:#fff;padding:9px 12px;border-radius:10px;font-size:13px}
+.playlist-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;box-shadow:0 4px 12px #1a101408}
+.playlist-videos{padding:9px 13px 13px;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;margin-top:-11px;background:#fff}
+.playlist-player{position:relative;margin-top:13px}.playlist-player .yt{display:block}
+.player-nav{position:absolute;inset:auto 10px 10px 10px;display:flex;justify-content:space-between;pointer-events:none}
+.player-nav button{pointer-events:auto;opacity:.96;padding:8px 13px;box-shadow:0 3px 0 #55101e,0 6px 12px #0005}
+.playlist-toggle{white-space:nowrap}
+:root[data-theme="dark"]{
+  color-scheme:dark;--bg:#151519;--panel:#222229;--ink:#f4f0f1;--muted:#b8afb4;
+  --main:#bd354b;--main-dark:#74182a;--soft:#39252b;--line:#484047;--good:#55b98e;
+  --side-color:#17171d;--shadow:0 14px 30px rgba(0,0,0,.28)
+}
+:root[data-theme="dark"] body{background:linear-gradient(135deg,rgba(8,8,11,.94),rgba(39,10,20,.9)),url("./yousef-duck.jpg") center/cover fixed;color:var(--ink)}
+:root[data-theme="dark"] .side{background:linear-gradient(160deg,#202027,#111116 72%,#310f19)}
+:root[data-theme="dark"] .top,:root[data-theme="dark"] .card,:root[data-theme="dark"] .teacher-card,:root[data-theme="dark"] .playlist-head,:root[data-theme="dark"] .playlist-videos{
+  background:rgba(34,34,41,.97);border-color:#484047;color:var(--ink)
+}
+:root[data-theme="dark"] .top h1,:root[data-theme="dark"] .card h2,:root[data-theme="dark"] .card h3,:root[data-theme="dark"] .card h4{color:#f0c4cc}
+:root[data-theme="dark"] .field label{color:#e3d6da}
+:root[data-theme="dark"] input,:root[data-theme="dark"] textarea,:root[data-theme="dark"] select{background:#18181e;color:#f4f0f1;border-color:#51464d}
+:root[data-theme="dark"] .day{background:#25252c;border-color:#484047}
+:root[data-theme="dark"] .notice{background:#3a2028;border-color:#74404d;color:#f5dce2}
+:root[data-theme="dark"] button.secondary{background:linear-gradient(180deg,#45434b,#302e35);color:#f6e9ed;border-color:#62545b;box-shadow:inset 0 1px 0 #ffffff20,0 4px 0 #17171c,0 8px 14px #0004}
+:root[data-theme="dark"] .timer{color:#f0788d}
+:root[data-theme="dark"] hr{border-color:var(--line)!important}
+:root[data-theme="dark"] .muted{color:#b8afb4}
+body,.side,.card,.day,input,textarea,select,.top{transition:background-color .2s,color .2s,border-color .2s}
+@media(max-width:900px){.app{grid-template-columns:215px minmax(0,1fr)}main{padding:20px}.side{padding:19px 12px}}
+@media(max-width:760px){
+  .app{display:block}.side{height:auto;position:relative;padding:13px;border-left:0;border-bottom:1px solid #ffffff20}
+  .brand{margin:0 7px 12px}.nav{display:flex;overflow:auto;padding:2px 0 8px}
+  .nav button{width:auto;white-space:nowrap;padding:9px 12px}.nav button:hover{transform:translateY(-2px)}
+  main{padding:14px}.top{padding:13px 14px;align-items:flex-start;flex-direction:column}.top h1{font-size:22px}
+  .card{padding:16px}.timer{font-size:50px}
+}</style></head>
 <body><div class="app"><aside class="side"><div class="brand"><img src="yousef-duck.jpg" alt="البطة"> <span>يـوسـف</span></div><nav class="nav" id="nav">
 <button class="active" data-page="home">الرئيسية</button><button data-page="week">الجدول الأسبوعي</button><button data-page="reminders">التذكيرات</button><button data-page="study">جدول المذاكرة</button><button data-page="pomodoro">بومودورو</button><button data-page="youtube">يوتيوب المذاكرة</button><button data-page="settings">الإعدادات</button><button data-page="about">حول البرنامج</button></nav></aside>
 <main><div class="top"><h1 id="pageTitle">الرئيسية</h1><div class="row"><button class="secondary" id="themeToggle" type="button" onclick="toggleTheme()">🌙 الوضع الداكن</button><span class="muted" id="today"></span></div></div>
