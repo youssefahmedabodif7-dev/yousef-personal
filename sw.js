@@ -1,4 +1,4 @@
-const CACHE = "yousef-pwa-v18";
+const CACHE = "yousef-pwa-v19";
 const APP_FILES = ["./", "./index.html", "./manifest.json", "./duck.svg", "./yousef-duck.jpg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_FILES)));
@@ -6,7 +6,7 @@ self.addEventListener("install", event => {
 });
 self.addEventListener("activate", event => {
   event.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))
+    caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("yousef-pwa-") && key !== CACHE).map(key => caches.delete(key))))
   );
   self.clients.claim();
 });
